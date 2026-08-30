@@ -1,0 +1,7 @@
+# Your actual interview data — may contain proprietary company questions.
+prepvault.db
+
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
